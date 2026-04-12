@@ -61,11 +61,11 @@ predict_price(location, sqft, bath, bhk)
 ## 📁 Project Structure
 
 Bengaluru_House_Price_Analysis_Using_ML/
-├── notebooks/
-│   └── Bangalore_House_Prices_ML.ipynb
-├── results/
-│   ── outlier_analysis.png
-│   └── prediction_examples.png
+├── Notebooks/
+│ └── Bangalore_House_Prices_ML.ipynb
+├── Results/
+│ ├── outlier_analysis.png
+│ └── prediction_examples.png
 ├── README.md
 ├── requirements.txt
 └── .gitignore
